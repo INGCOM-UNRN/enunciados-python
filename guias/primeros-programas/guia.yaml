@@ -1,0 +1,14 @@
+nombre: Primeros programas
+identificador: primeros-programas
+descripcion: >-
+  Los primeros ejercicios del gimnasio, con ayuda decreciente: del diagrama de flujo completo al
+  código con huecos. Abrí cada uno en hijitus y probalo con los casos de la consigna.
+ejercicios:
+- id: suma-dos-numeros
+- id: precio-con-iva
+- id: par-o-impar
+- id: multiplicar-dos-numeros
+- id: mayoria-de-edad
+- id: contar-hasta-n
+- id: promedio-tres-notas
+- id: positivo-negativo-cero

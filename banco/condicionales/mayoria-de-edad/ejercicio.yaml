@@ -1,0 +1,15 @@
+id: mayoria-de-edad
+titulo: Mayoría de edad
+tema: condicionales
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: programacion
+tipo: practica_guiada
+tags:
+- gimnasio
+- nivel-2
+pistas:
+- '`SI ... ENTONCES ... SINO` se traduce a `if ...:` y `else:`. Lo que va adentro lleva sangría.'
+verificado: false

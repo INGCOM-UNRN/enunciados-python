@@ -1,0 +1,16 @@
+id: contar-hasta-n
+titulo: Contar del 1 al N
+tema: while
+bloom: 3
+dificultad: inicial
+minutos_estimados: 15
+lenguaje: python
+familia: programacion
+tipo: practica_guiada
+tags:
+- gimnasio
+- nivel-2
+pistas:
+- '`MIENTRAS ... HACER` se traduce a `while ...:`.'
+- 'No te olvides de incrementar el contador dentro del lazo: si no, el lazo no termina nunca.'
+verificado: false

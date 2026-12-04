@@ -1,0 +1,17 @@
+id: adivinar-numero
+titulo: Adivinar un número
+tema: while
+bloom: 3
+dificultad: avanzada
+minutos_estimados: 25
+lenguaje: python
+familia: programacion
+tipo: laboratorio
+tags:
+- gimnasio
+- nivel-4
+pistas:
+- 'Para empezar, usá un número fijo: `numero_secreto = 42`. Más adelante podés usar `import random` y `random.randint(1,
+  100)`.'
+- 'Una variable `adivinado = False` controla el lazo: `while not adivinado:`.'
+verificado: false

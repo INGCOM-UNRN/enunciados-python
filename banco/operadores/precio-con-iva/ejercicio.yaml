@@ -1,0 +1,16 @@
+id: precio-con-iva
+titulo: Precio final con IVA
+tema: operadores
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: programacion
+tipo: practica_guiada
+tags:
+- gimnasio
+- nivel-1
+pistas:
+- El IVA se calcula multiplicando por 0.21 (que es el 21 %).
+- 'El precio puede tener decimales: convertilo con `float()`, no con `int()`.'
+verificado: false

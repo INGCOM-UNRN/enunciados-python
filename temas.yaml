@@ -1,0 +1,42 @@
+# Temario del banco de Python del ingreso: lo lee `deckard export html` para el sitio (títulos,
+# unidades, grafo y rutas). Los temas son las secciones del apunte del ingreso y la unidad es el
+# capítulo (docs/banco-ejercicios.md de hijitus, §2.1).
+
+titulo: Ejercicios de Python — Ingreso
+descripcion: >-
+  Ejercicios de Python del ingreso a Ingeniería en Computación, con pistas progresivas. Cada uno se
+  abre en hijitus, el entorno del curso, para resolverlo en texto o con bloques.
+lenguaje: python
+repositorio: https://github.com/INGCOM-UNRN/enunciados-python
+facetas: [tipo, familia]
+
+sitios:
+  apunte: https://ingcom-unrn.github.io/apunte-ingreso
+  enunciados: https://ingcom-unrn.github.io/enunciados-python
+  hijitus: https://ingcom-unrn.github.io/hijitus/
+
+temas:
+  entrada_salida:
+    titulo: Entrada y salida
+    requiere: []
+    apunte: [1_fundamentos.md]
+  operadores:
+    titulo: Operadores y expresiones
+    requiere: [entrada_salida]
+    apunte: [1_fundamentos.md]
+  condicionales:
+    titulo: Condicionales
+    requiere: [operadores]
+    apunte: [2_control_flujo.md]
+  while:
+    titulo: El lazo while
+    requiere: [condicionales]
+    apunte: [2_control_flujo.md]
+
+unidades:
+  - id: unidad_1
+    titulo: "Capítulo 1: Fundamentos"
+    temas: [entrada_salida, operadores]
+  - id: unidad_2
+    titulo: "Capítulo 2: Control de flujo"
+    temas: [condicionales, while]

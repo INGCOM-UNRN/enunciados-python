@@ -1,0 +1,16 @@
+id: factorial
+titulo: Factorial
+tema: while
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 20
+lenguaje: python
+familia: programacion
+tipo: laboratorio
+tags:
+- gimnasio
+- nivel-4
+pistas:
+- Usá una variable `factorial = 1` y multiplicala N veces.
+- 'Para el caso negativo, mostrá `Error: no existe factorial de números negativos`.'
+verificado: false

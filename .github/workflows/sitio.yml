@@ -1,0 +1,63 @@
+# Sitio del banco: `deckard export html` genera desde banco/, guias/ y temas.yaml el sitio HTML
+# (páginas, .md/.json/.hijitus.md por ejercicio y paquetes/catalogo.json). Nada de eso se versiona;
+# los diagramas salen de los SVG versionados en cada ejercicio (banco/**/diagramas/).
+name: Sitio
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  # deckard fijado a un commit publicado (el primero con lenguaje: python).
+  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@34998fdccd53eac6203ce24c7678796a2343b078
+  BASE_URL: /${{ github.event.repository.name }}
+
+jobs:
+  construir:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Instalar uv
+        uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.12"
+
+      - name: Lint del banco
+        run: uvx --from "$DECKARD" deckard bank lint
+
+      # Cada caso de tests/ con la salida de la solución (sin los mensajes de input()). Hasta que esté
+      # deckard-python, lo hace este script.
+      - name: Casos de prueba
+        run: python3 herramientas/verificar_casos.py
+
+      - name: Sitio HTML y catálogo
+        run: >-
+          uvx --from "$DECKARD" deckard export html
+          --base-url "$BASE_URL" --salida _build/html
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _build/html
+
+  desplegar:
+    if: github.event_name != 'pull_request'
+    needs: construir
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v5

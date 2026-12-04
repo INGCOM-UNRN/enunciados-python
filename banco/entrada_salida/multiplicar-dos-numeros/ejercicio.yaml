@@ -1,0 +1,16 @@
+id: multiplicar-dos-numeros
+titulo: Multiplicar dos números
+tema: entrada_salida
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: programacion
+tipo: practica_guiada
+tags:
+- gimnasio
+- nivel-2
+pistas:
+- Cada línea del pseudocódigo se traduce casi directamente a Python. `MOSTRAR` y `LEER` seguidos se juntan en un
+  `input("...")`.
+verificado: false

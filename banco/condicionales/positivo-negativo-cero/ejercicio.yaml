@@ -1,0 +1,15 @@
+id: positivo-negativo-cero
+titulo: Positivo, negativo o cero
+tema: condicionales
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 15
+lenguaje: python
+familia: programacion
+tipo: practica_guiada
+tags:
+- gimnasio
+- nivel-3
+pistas:
+- 'Con `elif` se encadena una segunda condición; el `else` final se lleva el caso que queda: el cero.'
+verificado: false

@@ -1,0 +1,16 @@
+id: fibonacci
+titulo: Serie de Fibonacci
+tema: while
+bloom: 4
+dificultad: avanzada
+minutos_estimados: 25
+lenguaje: python
+familia: programacion
+tipo: laboratorio
+tags:
+- gimnasio
+- nivel-5
+pistas:
+- 'Necesitás tres variables: los dos términos anteriores y el actual.'
+- 'En cada vuelta: mostrar, calcular el término nuevo y actualizar las variables.'
+verificado: false

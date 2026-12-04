@@ -1,0 +1,16 @@
+id: contar-digitos
+titulo: Contar dígitos
+tema: while
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 20
+lenguaje: python
+familia: programacion
+tipo: laboratorio
+tags:
+- gimnasio
+- nivel-4
+pistas:
+- En cada vuelta, dividí el número por 10 con la división entera `//` y aumentá un contador.
+- Si el número es negativo, cambiale el signo antes del lazo; el 0 es un caso aparte.
+verificado: false

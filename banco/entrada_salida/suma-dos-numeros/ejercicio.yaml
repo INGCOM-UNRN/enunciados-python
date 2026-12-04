@@ -1,0 +1,15 @@
+id: suma-dos-numeros
+titulo: Suma de dos números
+tema: entrada_salida
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: programacion
+tipo: practica_guiada
+tags:
+- gimnasio
+- nivel-1
+pistas:
+- 'Cada caja del diagrama es una línea de Python: `LEER num1` es `num1 = int(input(...))` y `MOSTRAR suma` es `print(...)`.'
+verificado: false

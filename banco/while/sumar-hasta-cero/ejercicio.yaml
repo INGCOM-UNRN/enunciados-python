@@ -1,0 +1,17 @@
+id: sumar-hasta-cero
+titulo: Sumar números hasta cero
+tema: while
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 20
+lenguaje: python
+familia: programacion
+tipo: practica_guiada
+tags:
+- gimnasio
+- nivel-3
+pistas:
+- Usá una variable `suma` inicializada en 0.
+- Usá un lazo `while` que se repita mientras el número no sea 0.
+- Leé el número antes del lazo y también al final de cada vuelta. Al terminar el lazo, mostrá la suma.
+verificado: false

@@ -1,0 +1,17 @@
+id: numero-primo
+titulo: Número primo
+tema: while
+bloom: 4
+dificultad: avanzada
+minutos_estimados: 25
+lenguaje: python
+familia: programacion
+tipo: laboratorio
+tags:
+- gimnasio
+- nivel-5
+pistas:
+- Un número es primo si ningún número entre 2 y N-1 lo divide exactamente.
+- 'Usá un lazo para probar los divisores: si encontrás uno, no es primo.'
+- El 1 y los negativos no son primos.
+verificado: false

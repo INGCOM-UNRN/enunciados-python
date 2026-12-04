@@ -1,0 +1,15 @@
+id: par-o-impar
+titulo: Par o impar
+tema: condicionales
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: programacion
+tipo: practica_guiada
+tags:
+- gimnasio
+- nivel-1
+pistas:
+- El operador `%` (módulo) da el resto de la división. Si el resto de dividir por 2 es 0, el número es par.
+verificado: false
