@@ -19,8 +19,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # deckard fijado a un commit publicado (con lenguaje: python y las guías para hijitus).
-  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@02854e669c4265356260ac3023cc8faea6ba9fa5
+  # deckard y deckard-python fijados a commits publicados.
+  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@bfa826da7128f5f270c705b8a8b8df085c8fc49d
+  DECKARD_PYTHON: git+https://github.com/INGCOM-UNRN/deckard-python@264af9da01381b017be9408fcbe46496452c2524
   BASE_URL: /${{ github.event.repository.name }}
 
 jobs:
@@ -37,10 +38,11 @@ jobs:
       - name: Lint del banco
         run: uvx --from "$DECKARD" deckard bank lint
 
-      # Cada caso de tests/ con la salida de la solución (sin los mensajes de input()). Hasta que esté
-      # deckard-python, lo hace este script.
+      # Cada caso de tests/ (y tests/ocultos/) contra solucion.py, con la semántica de deckard-python:
+      # sin los mensajes de input() y con el modo de comparar: del ejercicio.
       - name: Casos de prueba
-        run: python3 herramientas/verificar_casos.py
+        run: >-
+          uvx --from "$DECKARD" --with "$DECKARD_PYTHON" deckard verify --all --no-guardar
 
       - name: Sitio HTML y catálogo
         run: >-
