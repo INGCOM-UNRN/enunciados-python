@@ -19,8 +19,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # deckard fijado a un commit publicado (el primero con lenguaje: python).
-  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@34998fdccd53eac6203ce24c7678796a2343b078
+  # deckard fijado a un commit publicado (con lenguaje: python y las guías para hijitus).
+  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@02854e669c4265356260ac3023cc8faea6ba9fa5
   BASE_URL: /${{ github.event.repository.name }}
 
 jobs:
