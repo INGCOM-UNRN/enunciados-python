@@ -1,0 +1,17 @@
+id: parsons-contar-pares-hasta-n
+titulo: Contar pares hasta n
+tema: for
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- '`range(2, n + 1, 2)` genera pares: 2, 4, 6, ...'
+- El tercer parámetro (2) es el "paso"
+- '`n + 1` porque `range` no incluye el final'
+verificado: false

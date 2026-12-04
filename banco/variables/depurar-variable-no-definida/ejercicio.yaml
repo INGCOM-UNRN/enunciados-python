@@ -1,0 +1,15 @@
+id: depurar-variable-no-definida
+titulo: Variable no definida
+tema: variables
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- Python distingue entre mayúsculas y minúsculas.
+verificado: false

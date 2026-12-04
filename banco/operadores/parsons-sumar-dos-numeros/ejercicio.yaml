@@ -1,0 +1,17 @@
+id: parsons-sumar-dos-numeros
+titulo: Sumar dos números
+tema: operadores
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- '`int(input())` convierte el texto a número entero'
+- Necesitamos ambos números antes de sumar
+- Calcular antes de mostrar
+verificado: false

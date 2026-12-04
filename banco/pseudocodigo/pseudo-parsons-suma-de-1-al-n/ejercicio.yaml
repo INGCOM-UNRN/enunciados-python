@@ -1,0 +1,19 @@
+id: pseudo-parsons-suma-de-1-al-n
+titulo: Suma de 1 al n
+tema: pseudocodigo
+bloom: 2
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Inicializar suma en 0
+- Inicializar i en 1
+- 'Acumular: suma = suma + i'
+- Incrementar i en cada iteración
+verificado: false

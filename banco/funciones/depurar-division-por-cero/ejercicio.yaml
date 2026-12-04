@@ -1,0 +1,15 @@
+id: depurar-division-por-cero
+titulo: División por cero
+tema: funciones
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- Valida que `cantidad` no sea cero antes de dividir.
+verificado: false

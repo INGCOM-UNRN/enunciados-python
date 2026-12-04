@@ -16,13 +16,33 @@ sitios:
   hijitus: https://ingcom-unrn.github.io/hijitus/
 
 temas:
+  pseudocodigo:
+    titulo: Pseudocódigo
+    requiere: []
+    apunte: [0_primeros_pasos.md]
+  prueba_escritorio:
+    titulo: Pruebas de escritorio
+    requiere: [pseudocodigo]
+    apunte: [0_primeros_pasos.md]
+  variables:
+    titulo: Variables y asignación
+    requiere: []
+    apunte: [1_fundamentos.md]
+  tipos:
+    titulo: Tipos de datos
+    requiere: [variables]
+    apunte: [1_fundamentos.md]
   entrada_salida:
     titulo: Entrada y salida
-    requiere: []
+    requiere: [variables]
     apunte: [1_fundamentos.md]
   operadores:
     titulo: Operadores y expresiones
     requiere: [entrada_salida]
+    apunte: [1_fundamentos.md]
+  conversiones:
+    titulo: Conversiones de tipo
+    requiere: [tipos, entrada_salida]
     apunte: [1_fundamentos.md]
   condicionales:
     titulo: Condicionales
@@ -32,11 +52,47 @@ temas:
     titulo: El lazo while
     requiere: [condicionales]
     apunte: [2_control_flujo.md]
+  for:
+    titulo: El lazo for
+    requiere: [while]
+    apunte: [2_control_flujo.md]
+  listas:
+    titulo: Listas
+    requiere: [for]
+    apunte: [3_estructuras.md]
+  diccionarios:
+    titulo: Diccionarios
+    requiere: [listas]
+    apunte: [3_estructuras.md]
+  funciones:
+    titulo: Funciones
+    requiere: [condicionales, while]
+    apunte: [4_funciones.md]
+  alcance:
+    titulo: Alcance de las variables
+    requiere: [funciones]
+    apunte: [4_funciones.md]
+  ia:
+    titulo: Uso responsable de la IA
+    requiere: []
+    apunte: [Z_ia.md]
 
 unidades:
+  - id: unidad_0
+    titulo: "Capítulo 0: Primeros pasos"
+    temas: [pseudocodigo, prueba_escritorio]
   - id: unidad_1
     titulo: "Capítulo 1: Fundamentos"
-    temas: [entrada_salida, operadores]
+    temas: [variables, tipos, entrada_salida, operadores, conversiones]
   - id: unidad_2
     titulo: "Capítulo 2: Control de flujo"
-    temas: [condicionales, while]
+    temas: [condicionales, while, for]
+  - id: unidad_3
+    titulo: "Capítulo 3: Estructuras de datos"
+    temas: [listas, diccionarios]
+  - id: unidad_4
+    titulo: "Capítulo 4: Funciones"
+    temas: [funciones, alcance]
+  - id: unidad_ia
+    titulo: "Uso responsable de la IA"
+    temas: [ia]

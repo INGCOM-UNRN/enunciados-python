@@ -1,0 +1,13 @@
+id: escritorio-numero-mayor
+titulo: Número mayor
+tema: condicionales
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: escritorio
+tipo: practica_guiada
+tags:
+- gimnasio
+- escritorio
+verificado: false

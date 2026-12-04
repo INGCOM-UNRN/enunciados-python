@@ -1,0 +1,22 @@
+nombre: Depuración
+identificador: depuracion
+descripcion: 'Programas con errores: encontralos con el depurador de hijitus (paso a paso y el inspector
+  de variables) y corregilos.'
+ejercicios:
+- id: depurar-error-de-indentacion
+- id: depurar-variable-no-definida
+- id: depurar-division-por-cero
+- id: depurar-error-de-tipo
+- id: depurar-indice-fuera-de-rango
+- id: depurar-error-en-bucle-infinito
+- id: depurar-parametros-faltantes
+- id: depurar-comparacion-vs-asignacion
+- id: depurar-concatenacion-de-tipos-incompatibles
+- id: depurar-error-en-diccionario
+- id: depurar-modificacion-de-string
+- id: depurar-return-en-el-lugar-incorrecto
+- id: depurar-scope-de-variables
+- id: depurar-error-logico-en-condicion
+- id: depurar-lista-mutada-en-bucle
+- id: depurar-multiples-errores
+- id: depurar-error-sutil-de-logica

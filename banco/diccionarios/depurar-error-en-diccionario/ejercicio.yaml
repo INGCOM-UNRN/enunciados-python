@@ -1,0 +1,15 @@
+id: depurar-error-en-diccionario
+titulo: Error en diccionario
+tema: diccionarios
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- Estás intentando acceder a una clave que no existe.
+verificado: false

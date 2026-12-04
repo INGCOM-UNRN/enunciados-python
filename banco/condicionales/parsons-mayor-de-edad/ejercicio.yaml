@@ -1,0 +1,17 @@
+id: parsons-mayor-de-edad
+titulo: Mayor de edad
+tema: condicionales
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- El `if` termina con `:`
+- Lo indentado va dentro del `if`
+- El `else` va al mismo nivel que el `if`
+verificado: false

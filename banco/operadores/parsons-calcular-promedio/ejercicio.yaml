@@ -1,0 +1,17 @@
+id: parsons-calcular-promedio
+titulo: Calcular promedio
+tema: operadores
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Leer las tres notas primero
+- Sumarlas, después dividir por 3
+- El orden de lectura debe ser lógico
+verificado: false

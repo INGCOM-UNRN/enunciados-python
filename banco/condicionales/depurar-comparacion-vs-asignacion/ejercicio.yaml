@@ -1,0 +1,15 @@
+id: depurar-comparacion-vs-asignacion
+titulo: Comparación vs asignación
+tema: condicionales
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- '`=` es asignación, `==` es comparación.'
+verificado: false

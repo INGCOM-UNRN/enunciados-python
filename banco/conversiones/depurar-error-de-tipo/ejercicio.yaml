@@ -1,0 +1,15 @@
+id: depurar-error-de-tipo
+titulo: Error de tipo
+tema: conversiones
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- '`input()` siempre devuelve un string.'
+verificado: false

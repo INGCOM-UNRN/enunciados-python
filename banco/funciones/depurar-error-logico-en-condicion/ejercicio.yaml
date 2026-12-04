@@ -1,0 +1,15 @@
+id: depurar-error-logico-en-condicion
+titulo: Error lógico en condición
+tema: funciones
+bloom: 3
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- Un número es par cuando el resto es 0, no 1.
+verificado: false

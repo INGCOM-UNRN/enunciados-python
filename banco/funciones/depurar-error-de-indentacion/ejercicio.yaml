@@ -1,0 +1,15 @@
+id: depurar-error-de-indentacion
+titulo: Error de indentación
+tema: funciones
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- Python usa indentación para definir bloques de código.
+verificado: false

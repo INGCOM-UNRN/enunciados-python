@@ -1,0 +1,15 @@
+id: depurar-return-en-el-lugar-incorrecto
+titulo: Return en el lugar incorrecto
+tema: funciones
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- ¿Cuándo debe ejecutarse el `return`?
+verificado: false

@@ -1,0 +1,28 @@
+nombre: Parsons en Python
+identificador: parsons-python
+descripcion: 'Líneas de código mezcladas: ordenalas e indentalas. En hijitus llegan como bloques sueltos
+  que se arrastran a su lugar.'
+ejercicios:
+- id: parsons-saludo-simple
+- id: parsons-sumar-dos-numeros
+- id: parsons-calcular-promedio
+- id: parsons-area-de-rectangulo
+- id: parsons-mayor-de-edad
+- id: parsons-numero-par-o-impar
+- id: parsons-calificacion
+- id: parsons-descuento-por-monto
+- id: parsons-contar-del-1-al-5
+- id: parsons-tabla-de-multiplicar
+- id: parsons-sumar-numeros-hasta-n
+- id: parsons-contar-pares-hasta-n
+- id: parsons-validar-entrada
+- id: parsons-sumar-pares-e-impares
+- id: parsons-encontrar-el-mayor
+- id: parsons-contar-digitos
+- id: parsons-funcion-saludo
+- id: parsons-funcion-calcular-area
+- id: parsons-funcion-par-o-impar
+- id: parsons-funcion-factorial
+- id: parsons-promedio-con-validacion
+- id: parsons-fibonacci-con-funcion
+- id: parsons-juego-de-adivinanza

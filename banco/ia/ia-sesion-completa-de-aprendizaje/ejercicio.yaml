@@ -1,0 +1,14 @@
+id: ia-sesion-completa-de-aprendizaje
+titulo: Sesión completa de aprendizaje
+tema: ia
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 15
+lenguaje: python
+familia: ia
+tipo: concepto
+hijitus: false
+tags:
+- gimnasio
+- ia
+verificado: false

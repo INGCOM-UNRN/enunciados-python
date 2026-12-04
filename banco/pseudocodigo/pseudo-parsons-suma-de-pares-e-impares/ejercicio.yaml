@@ -1,0 +1,19 @@
+id: pseudo-parsons-suma-de-pares-e-impares
+titulo: Suma de pares e impares
+tema: pseudocodigo
+bloom: 2
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- 'Inicializar dos acumuladores: sumaPares y sumaImpares'
+- Dentro del lazo, leer cada número
+- Usar % 2 para verificar si es par
+- Si es par, sumar a sumaPares; si no, a sumaImpares
+verificado: false

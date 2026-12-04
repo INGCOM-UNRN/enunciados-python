@@ -1,0 +1,14 @@
+id: ia-simulacion-de-debugging
+titulo: Simulación de debugging
+tema: ia
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 15
+lenguaje: python
+familia: ia
+tipo: concepto
+hijitus: false
+tags:
+- gimnasio
+- ia
+verificado: false

@@ -1,0 +1,18 @@
+id: parsons-encontrar-el-mayor
+titulo: Encontrar el mayor
+tema: for
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Inicializar `mayor` con un valor muy pequeño
+- Usar `for` para leer N números
+- Comparar cada número con el mayor actual
+- Actualizar si encontramos uno más grande
+verificado: false

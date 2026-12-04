@@ -1,0 +1,17 @@
+id: parsons-numero-par-o-impar
+titulo: Número par o impar
+tema: condicionales
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- '`%` es el operador módulo (resto de la división)'
+- Si el resto al dividir por 2 es 0, es par
+- Cuidado con la indentación
+verificado: false

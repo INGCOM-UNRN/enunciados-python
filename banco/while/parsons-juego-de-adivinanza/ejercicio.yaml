@@ -1,0 +1,14 @@
+id: parsons-juego-de-adivinanza
+titulo: Juego de adivinanza
+tema: while
+bloom: 3
+dificultad: desafio
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: desafio
+tags:
+- gimnasio
+- parsons
+- extra
+verificado: false

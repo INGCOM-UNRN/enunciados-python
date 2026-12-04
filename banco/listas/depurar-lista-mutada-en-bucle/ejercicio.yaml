@@ -1,0 +1,15 @@
+id: depurar-lista-mutada-en-bucle
+titulo: Lista mutada en bucle
+tema: listas
+bloom: 3
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- Modificar una lista mientras la iterás puede causar problemas.
+verificado: false

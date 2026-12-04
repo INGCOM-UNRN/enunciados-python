@@ -1,0 +1,14 @@
+nombre: 'Capítulo 3: Estructuras de datos'
+identificador: capitulo-3
+descripcion: Los ejercicios del capítulo 3 que se resuelven en hijitus, por tema y de menor a mayor dificultad.
+ejercicios:
+- id: depurar-indice-fuera-de-rango
+- id: escritorio-modificar-lista
+- id: escritorio-recorrido-de-lista
+- id: depurar-lista-mutada-en-bucle
+- id: escritorio-busqueda-del-mayor
+- id: escritorio-contar-pares
+- id: escritorio-lista-invertida
+- id: escritorio-reemplazar-negativos
+- id: escritorio-sumar-posiciones-pares
+- id: depurar-error-en-diccionario

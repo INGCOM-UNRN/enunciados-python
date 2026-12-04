@@ -1,0 +1,19 @@
+id: parsons-funcion-calcular-area
+titulo: Función calcular área
+tema: funciones
+bloom: 3
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Definir la función primero
+- '`return` devuelve el resultado'
+- Leer los datos
+- Llamar a la función con los datos
+- Guardar el resultado y mostrarlo
+verificado: false

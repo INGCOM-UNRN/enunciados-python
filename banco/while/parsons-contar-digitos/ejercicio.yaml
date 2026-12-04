@@ -1,0 +1,17 @@
+id: parsons-contar-digitos
+titulo: Contar dígitos
+tema: while
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- '`//` es división entera (descarta decimales)'
+- Dividir por 10 elimina el último dígito
+- Contar cuántas veces se puede dividir
+verificado: false

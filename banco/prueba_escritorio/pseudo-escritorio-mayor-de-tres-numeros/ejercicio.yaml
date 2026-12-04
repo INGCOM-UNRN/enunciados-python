@@ -1,0 +1,14 @@
+id: pseudo-escritorio-mayor-de-tres-numeros
+titulo: Mayor de tres números
+tema: prueba_escritorio
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 15
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- escritorio
+verificado: false

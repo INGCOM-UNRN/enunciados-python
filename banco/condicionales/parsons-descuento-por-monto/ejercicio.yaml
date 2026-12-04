@@ -1,0 +1,17 @@
+id: parsons-descuento-por-monto
+titulo: Descuento por monto
+tema: condicionales
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Si hay descuento, calcular y restar
+- Si no, el total es el monto original
+- Ambas ramas calculan `total`
+verificado: false

@@ -1,0 +1,18 @@
+id: parsons-sumar-pares-e-impares
+titulo: Sumar pares e impares
+tema: for
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Inicializar dos acumuladores
+- Usar `for` para repetir N veces
+- Dentro del `for`, leer y decidir si es par
+- Sumar al acumulador correspondiente
+verificado: false

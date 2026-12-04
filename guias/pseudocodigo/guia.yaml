@@ -1,0 +1,38 @@
+nombre: Algoritmos en pseudocódigo
+identificador: pseudocodigo
+descripcion: 'Calistenia de código: Parsons y pruebas de escritorio en pseudocódigo y diagramas de flujo,
+  para resolver en papel.'
+ejercicios:
+- id: pseudo-escritorio-area-de-rectangulo
+- id: pseudo-escritorio-descuento-del-10
+- id: pseudo-escritorio-numero-positivo-o-negativo
+- id: pseudo-escritorio-tabla-del-5
+- id: pseudo-escritorio-mayor-de-tres-numeros
+- id: pseudo-parsons-saludar
+- id: pseudo-parsons-calcular-doble
+- id: pseudo-parsons-sumar-tres-numeros
+- id: pseudo-parsons-calcular-area-de-circulo
+- id: pseudo-parsons-convertir-horas-a-minutos
+- id: pseudo-parsons-mayor-de-edad
+- id: pseudo-parsons-numero-positivo-o-negativo
+- id: pseudo-parsons-aprobar-o-desaprobar
+- id: pseudo-parsons-descuento-por-compra
+- id: pseudo-parsons-numero-par-o-impar
+- id: pseudo-parsons-contar-del-1-al-5
+- id: pseudo-parsons-suma-de-1-al-n
+- id: pseudo-parsons-tabla-de-multiplicar
+- id: pseudo-parsons-contar-pares-hasta-n
+- id: pseudo-parsons-contar-digitos
+- id: pseudo-parsons-validar-entrada
+- id: pseudo-parsons-suma-de-pares-e-impares
+- id: pseudo-parsons-encontrar-el-mayor
+- id: pseudo-parsons-adivinar-numero
+- id: pseudo-parsons-factorial
+- id: pseudo-parsons-promedio-de-tres-numeros
+- id: pseudo-parsons-encontrar-el-minimo-de-tres
+- id: pseudo-parsons-numeros-pares-ascendentes-y-descendentes
+- id: pseudo-escritorio-conversion-de-temperatura
+- id: pseudo-escritorio-calcular-edad
+- id: pseudo-escritorio-aprobar-o-desaprobar
+- id: pseudo-escritorio-sumar-numeros-pares-del-2-al-10
+- id: pseudo-escritorio-encontrar-el-minimo

@@ -1,0 +1,17 @@
+id: pseudo-parsons-calcular-doble
+titulo: Calcular doble
+tema: pseudocodigo
+bloom: 2
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- ¿Qué necesitamos antes de calcular el doble?
+- ¿El cálculo va antes o después de leer?
+verificado: false

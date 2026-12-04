@@ -1,0 +1,17 @@
+id: pseudo-parsons-calcular-area-de-circulo
+titulo: Calcular área de círculo
+tema: pseudocodigo
+bloom: 2
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- La fórmula usa radio multiplicado por sí mismo
+- Necesitamos el radio antes de calcular
+verificado: false

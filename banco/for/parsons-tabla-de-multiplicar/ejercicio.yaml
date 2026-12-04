@@ -1,0 +1,17 @@
+id: parsons-tabla-de-multiplicar
+titulo: Tabla de multiplicar
+tema: for
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- '`range(1, 11)` genera números del 1 al 10'
+- '`for` itera automáticamente'
+- Dentro del `for`, calcular y mostrar
+verificado: false

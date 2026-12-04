@@ -1,0 +1,15 @@
+id: depurar-concatenacion-de-tipos-incompatibles
+titulo: Concatenación de tipos incompatibles
+tema: conversiones
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- No podés concatenar strings con números directamente.
+verificado: false

@@ -1,0 +1,18 @@
+id: parsons-funcion-par-o-impar
+titulo: Función par o impar
+tema: funciones
+bloom: 3
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- La función retorna `True` o `False`
+- Definir la función primero
+- Después, leer el número
+- Llamar a la función en el `if`
+verificado: false

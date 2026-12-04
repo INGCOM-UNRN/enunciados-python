@@ -1,0 +1,18 @@
+id: pseudo-parsons-saludar
+titulo: Saludar
+tema: pseudocodigo
+bloom: 2
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- ¿Cuál es la primera línea de todo algoritmo?
+- ¿Primero mostramos el mensaje o leemos?
+- ¿Cuál es la última línea?
+verificado: false

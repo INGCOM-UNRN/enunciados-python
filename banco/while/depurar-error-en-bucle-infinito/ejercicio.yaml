@@ -1,0 +1,15 @@
+id: depurar-error-en-bucle-infinito
+titulo: Error en bucle infinito
+tema: while
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- La variable de control debe cambiar en cada iteración.
+verificado: false

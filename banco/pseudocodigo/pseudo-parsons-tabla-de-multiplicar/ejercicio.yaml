@@ -1,0 +1,17 @@
+id: pseudo-parsons-tabla-de-multiplicar
+titulo: Tabla de multiplicar
+tema: pseudocodigo
+bloom: 2
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- i va de 1 a 10
+- 'En cada iteración: calcular resultado, mostrarlo, incrementar i'
+verificado: false

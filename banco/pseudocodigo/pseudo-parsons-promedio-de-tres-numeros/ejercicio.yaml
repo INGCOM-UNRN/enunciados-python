@@ -1,0 +1,15 @@
+id: pseudo-parsons-promedio-de-tres-numeros
+titulo: Promedio de tres números
+tema: pseudocodigo
+bloom: 2
+dificultad: desafio
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: desafio
+hijitus: false
+tags:
+- gimnasio
+- parsons
+- extra
+verificado: false

@@ -1,0 +1,13 @@
+id: escritorio-lazo-for-con-range
+titulo: Lazo for con range
+tema: for
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: escritorio
+tipo: practica_guiada
+tags:
+- gimnasio
+- escritorio
+verificado: false

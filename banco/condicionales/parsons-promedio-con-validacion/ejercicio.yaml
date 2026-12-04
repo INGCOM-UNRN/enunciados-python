@@ -1,0 +1,14 @@
+id: parsons-promedio-con-validacion
+titulo: Promedio con validación
+tema: condicionales
+bloom: 3
+dificultad: desafio
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: desafio
+tags:
+- gimnasio
+- parsons
+- extra
+verificado: false

@@ -1,0 +1,14 @@
+id: escritorio-lista-invertida
+titulo: Lista invertida
+tema: listas
+bloom: 3
+dificultad: desafio
+minutos_estimados: 10
+lenguaje: python
+familia: escritorio
+tipo: desafio
+tags:
+- gimnasio
+- escritorio
+- extra
+verificado: false

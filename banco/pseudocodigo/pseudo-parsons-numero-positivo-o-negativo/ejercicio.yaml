@@ -1,0 +1,17 @@
+id: pseudo-parsons-numero-positivo-o-negativo
+titulo: Número positivo o negativo
+tema: pseudocodigo
+bloom: 2
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Usar >= 0 para incluir el cero como positivo
+- Recuerda la indentación dentro del SI y SINO
+verificado: false

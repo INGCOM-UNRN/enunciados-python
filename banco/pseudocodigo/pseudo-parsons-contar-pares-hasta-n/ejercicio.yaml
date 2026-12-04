@@ -1,0 +1,18 @@
+id: pseudo-parsons-contar-pares-hasta-n
+titulo: Contar pares hasta n
+tema: pseudocodigo
+bloom: 2
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Empezar en 2 (primer par)
+- Incrementar de 2 en 2 (par = par + 2)
+- Continuar mientras par <= n
+verificado: false

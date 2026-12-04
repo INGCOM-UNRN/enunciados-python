@@ -1,0 +1,18 @@
+nombre: 'Capítulo 1: Fundamentos'
+identificador: capitulo-1
+descripcion: Los ejercicios del capítulo 1 que se resuelven en hijitus, por tema y de menor a mayor dificultad.
+ejercicios:
+- id: depurar-variable-no-definida
+- id: escritorio-intercambio-de-valores
+- id: depurar-modificacion-de-string
+- id: multiplicar-dos-numeros
+- id: suma-dos-numeros
+- id: parsons-saludo-simple
+- id: precio-con-iva
+- id: escritorio-operaciones-aritmeticas
+- id: parsons-area-de-rectangulo
+- id: parsons-calcular-promedio
+- id: parsons-sumar-dos-numeros
+- id: promedio-tres-notas
+- id: depurar-error-de-tipo
+- id: depurar-concatenacion-de-tipos-incompatibles

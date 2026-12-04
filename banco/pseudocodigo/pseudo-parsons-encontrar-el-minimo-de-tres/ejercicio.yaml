@@ -1,0 +1,15 @@
+id: pseudo-parsons-encontrar-el-minimo-de-tres
+titulo: Encontrar el mínimo de tres
+tema: pseudocodigo
+bloom: 2
+dificultad: desafio
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: desafio
+hijitus: false
+tags:
+- gimnasio
+- parsons
+- extra
+verificado: false

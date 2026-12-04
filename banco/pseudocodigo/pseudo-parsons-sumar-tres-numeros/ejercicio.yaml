@@ -1,0 +1,17 @@
+id: pseudo-parsons-sumar-tres-numeros
+titulo: Sumar tres números
+tema: pseudocodigo
+bloom: 2
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Necesitamos leer los tres números antes de sumarlos
+- El orden de lectura puede ser num1, num2, num3
+verificado: false

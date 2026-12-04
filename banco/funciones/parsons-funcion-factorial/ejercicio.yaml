@@ -1,0 +1,19 @@
+id: parsons-funcion-factorial
+titulo: Función factorial
+tema: funciones
+bloom: 3
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Definir la función primero
+- Inicializar `resultado` en 1
+- Usar `for` para multiplicar
+- Retornar el resultado
+- Después, leer N, validar y llamar
+verificado: false

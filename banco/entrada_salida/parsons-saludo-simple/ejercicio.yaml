@@ -1,0 +1,16 @@
+id: parsons-saludo-simple
+titulo: Saludo simple
+tema: entrada_salida
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Primero leer, después mostrar
+- '`input()` siempre devuelve texto (string)'
+verificado: false

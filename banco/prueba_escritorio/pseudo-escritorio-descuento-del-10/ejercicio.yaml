@@ -1,0 +1,14 @@
+id: pseudo-escritorio-descuento-del-10
+titulo: Descuento del 10%
+tema: prueba_escritorio
+bloom: 3
+dificultad: inicial
+minutos_estimados: 15
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- escritorio
+verificado: false

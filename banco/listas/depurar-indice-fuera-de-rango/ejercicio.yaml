@@ -1,0 +1,15 @@
+id: depurar-indice-fuera-de-rango
+titulo: Índice fuera de rango
+tema: listas
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- Los índices válidos para esta lista son 0, 1 y 2.
+verificado: false

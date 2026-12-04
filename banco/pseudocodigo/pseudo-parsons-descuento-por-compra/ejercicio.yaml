@@ -1,0 +1,18 @@
+id: pseudo-parsons-descuento-por-compra
+titulo: Descuento por compra
+tema: pseudocodigo
+bloom: 2
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- 10% = 0.10
+- Si hay descuento, restamos. Si no hay, el total es el monto original
+- Ambas ramas del SI calculan el total
+verificado: false

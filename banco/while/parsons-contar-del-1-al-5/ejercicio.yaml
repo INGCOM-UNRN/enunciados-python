@@ -1,0 +1,17 @@
+id: parsons-contar-del-1-al-5
+titulo: Contar del 1 al 5
+tema: while
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Inicializar `i` antes del lazo
+- 'Condición: `i <= 5`'
+- Incrementar `i` dentro del lazo
+verificado: false

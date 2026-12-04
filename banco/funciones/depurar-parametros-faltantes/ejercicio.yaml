@@ -1,0 +1,15 @@
+id: depurar-parametros-faltantes
+titulo: Parámetros faltantes
+tema: funciones
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- La función requiere dos argumentos.
+verificado: false

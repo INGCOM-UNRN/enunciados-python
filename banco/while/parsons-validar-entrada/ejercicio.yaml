@@ -1,0 +1,17 @@
+id: parsons-validar-entrada
+titulo: Validar entrada
+tema: while
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Leer una vez antes del `while`
+- Si no es válido, leer de nuevo dentro del lazo
+- Salir cuando sea válido
+verificado: false

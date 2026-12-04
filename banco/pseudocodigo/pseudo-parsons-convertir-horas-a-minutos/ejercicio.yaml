@@ -1,0 +1,17 @@
+id: pseudo-parsons-convertir-horas-a-minutos
+titulo: Convertir horas a minutos
+tema: pseudocodigo
+bloom: 2
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- 1 hora = 60 minutos, entonces multiplicamos por 60
+- Primero leemos, después calculamos, después mostramos
+verificado: false

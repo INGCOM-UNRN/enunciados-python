@@ -1,0 +1,20 @@
+id: pseudo-parsons-factorial
+titulo: Factorial
+tema: pseudocodigo
+bloom: 2
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Validar que n no sea negativo
+- Si es negativo, mostrar error y terminar
+- Si es válido, inicializar factorial en 1
+- Multiplicar factorial por cada número de 1 a n
+- 'La estructura es: SI-SINO, y dentro del SINO está el MIENTRAS'
+verificado: false

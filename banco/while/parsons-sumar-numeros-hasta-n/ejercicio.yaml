@@ -1,0 +1,18 @@
+id: parsons-sumar-numeros-hasta-n
+titulo: Sumar números hasta n
+tema: while
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Inicializar `suma` en 0 (acumulador)
+- Inicializar `i` en 1 (contador)
+- Acumular dentro del lazo
+- Incrementar `i`
+verificado: false

@@ -1,0 +1,17 @@
+id: parsons-calificacion
+titulo: Calificación
+tema: condicionales
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Usar `if`, `elif`, `else` en ese orden
+- Verificar primero la nota más alta
+- Cuidado con la indentación de cada bloque
+verificado: false

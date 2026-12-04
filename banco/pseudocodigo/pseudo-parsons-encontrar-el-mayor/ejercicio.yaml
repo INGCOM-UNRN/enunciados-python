@@ -1,0 +1,19 @@
+id: pseudo-parsons-encontrar-el-mayor
+titulo: Encontrar el mayor
+tema: pseudocodigo
+bloom: 2
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Inicializar mayor con un valor muy pequeño
+- Leer cada número y comparar con el mayor actual
+- Si es más grande, actualizar mayor
+- Al final, mayor tiene el valor más grande
+verificado: false

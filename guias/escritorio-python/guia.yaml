@@ -1,0 +1,18 @@
+nombre: Pruebas de escritorio en Python
+identificador: escritorio-python
+descripcion: Seguí la ejecución de cada programa con una tabla. Después comprobala en hijitus, paso a
+  paso con el depurador.
+ejercicios:
+- id: escritorio-intercambio-de-valores
+- id: escritorio-operaciones-aritmeticas
+- id: escritorio-numero-mayor
+- id: escritorio-clasificacion-de-nota
+- id: escritorio-acumulador
+- id: escritorio-lazo-for-con-range
+- id: escritorio-recorrido-de-lista
+- id: escritorio-modificar-lista
+- id: escritorio-contar-pares
+- id: escritorio-busqueda-del-mayor
+- id: escritorio-lista-invertida
+- id: escritorio-sumar-posiciones-pares
+- id: escritorio-reemplazar-negativos

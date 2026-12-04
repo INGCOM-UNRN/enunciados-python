@@ -1,0 +1,13 @@
+id: escritorio-contar-pares
+titulo: Contar pares
+tema: listas
+bloom: 3
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: escritorio
+tipo: practica_guiada
+tags:
+- gimnasio
+- escritorio
+verificado: false

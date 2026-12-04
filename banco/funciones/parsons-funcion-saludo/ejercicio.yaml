@@ -1,0 +1,17 @@
+id: parsons-funcion-saludo
+titulo: Función saludo
+tema: funciones
+bloom: 3
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Primero definir la función con `def`
+- La función tiene un parámetro `nombre`
+- Después del `def`, leer y llamar
+verificado: false

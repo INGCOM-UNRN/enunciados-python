@@ -1,0 +1,15 @@
+id: depurar-scope-de-variables
+titulo: Scope de variables
+tema: alcance
+bloom: 3
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- El problema está relacionado con el scope de la variable.
+verificado: false

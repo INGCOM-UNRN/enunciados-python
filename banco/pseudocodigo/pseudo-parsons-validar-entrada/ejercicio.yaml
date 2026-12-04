@@ -1,0 +1,18 @@
+id: pseudo-parsons-validar-entrada
+titulo: Validar entrada
+tema: pseudocodigo
+bloom: 2
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Leer una vez antes del lazo
+- Si no es válido, mostrar error y leer de nuevo
+- Continuar hasta que sea válido (1 a 10)
+verificado: false

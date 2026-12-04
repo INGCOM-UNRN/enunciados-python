@@ -1,0 +1,19 @@
+id: pseudo-parsons-adivinar-numero
+titulo: Adivinar número
+tema: pseudocodigo
+bloom: 2
+dificultad: avanzada
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Asignar el número secreto (42) al inicio
+- Pedir el primer intento
+- 'Mientras no acierte: dar pista y pedir otro intento'
+- 'Usar SI anidados: primero verificar ==, luego <, luego (resto es >)'
+verificado: false

@@ -1,0 +1,20 @@
+nombre: Uso responsable de la IA
+identificador: uso-ia
+descripcion: 'Ejercicios para usar la IA como herramienta de aprendizaje: prompts, técnicas y criterios.
+  Se resuelven fuera de hijitus.'
+ejercicios:
+- id: ia-identificar-prompts-deficientes
+- id: ia-completar-prompts-parciales
+- id: ia-prompting-socratico
+- id: ia-explicacion-por-capas
+- id: ia-debugging-guiado
+- id: ia-metodo-de-feynman-inverso
+- id: ia-preparacion-para-ejercicios
+- id: ia-exploracion-de-alternativas
+- id: ia-conexion-de-conceptos
+- id: ia-casos-eticos
+- id: ia-declaracion-de-uso
+- id: ia-checklist-de-uso-responsable
+- id: ia-senales-de-alerta
+- id: ia-sesion-completa-de-aprendizaje
+- id: ia-simulacion-de-debugging

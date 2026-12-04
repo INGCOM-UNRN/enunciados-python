@@ -1,0 +1,14 @@
+id: ia-preparacion-para-ejercicios
+titulo: Preparación para ejercicios
+tema: ia
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 15
+lenguaje: python
+familia: ia
+tipo: concepto
+hijitus: false
+tags:
+- gimnasio
+- ia
+verificado: false

@@ -1,0 +1,19 @@
+id: pseudo-parsons-contar-del-1-al-5
+titulo: Contar del 1 al 5
+tema: pseudocodigo
+bloom: 2
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Inicializar i en 1 antes del lazo
+- El lazo se repite mientras i <= 5
+- 'Dentro del lazo: mostrar i, luego incrementarlo'
+- No olvides el FIN_MIENTRAS
+verificado: false

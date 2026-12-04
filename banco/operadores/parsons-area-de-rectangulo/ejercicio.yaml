@@ -1,0 +1,16 @@
+id: parsons-area-de-rectangulo
+titulo: Área de rectángulo
+tema: operadores
+bloom: 3
+dificultad: inicial
+minutos_estimados: 10
+lenguaje: python
+familia: parsons
+tipo: practica_guiada
+tags:
+- gimnasio
+- parsons
+pistas:
+- Área = base × altura
+- Necesitamos ambos valores antes de calcular
+verificado: false

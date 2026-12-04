@@ -1,0 +1,19 @@
+id: pseudo-parsons-contar-digitos
+titulo: Contar dígitos
+tema: pseudocodigo
+bloom: 2
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: pseudocodigo
+tipo: practica_guiada
+hijitus: false
+tags:
+- gimnasio
+- parsons
+pistas:
+- Inicializar contador en 0
+- Dividir el número por 10 repetidamente
+- Contar cuántas veces se divide
+- Continuar mientras numero > 0
+verificado: false

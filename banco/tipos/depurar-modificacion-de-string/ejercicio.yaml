@@ -1,0 +1,15 @@
+id: depurar-modificacion-de-string
+titulo: Modificación de string
+tema: tipos
+bloom: 3
+dificultad: intermedia
+minutos_estimados: 10
+lenguaje: python
+familia: depuracion
+tipo: practica_guiada
+tags:
+- gimnasio
+- depuracion
+pistas:
+- Los strings en Python son inmutables.
+verificado: false
