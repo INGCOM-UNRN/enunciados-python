@@ -21,7 +21,7 @@ concurrency:
 env:
   # deckard y deckard-python fijados a commits publicados.
   DECKARD: git+https://github.com/INGCOM-UNRN/deckard@c3b03f16ee6bede8ab210b6ccf3dc0b6a24cbc27
-  DECKARD_PYTHON_PKG: git+https://github.com/INGCOM-UNRN/deckard-python@65d8cafaf0bea6873b0e7296fdf3dfa951f97195
+  DECKARD_PYTHON_PKG: git+https://github.com/INGCOM-UNRN/deckard-python@a724f1b0cee2d4f3c1919a83a562e0f370e8e086
   BASE_URL: /${{ github.event.repository.name }}
 
 jobs:
