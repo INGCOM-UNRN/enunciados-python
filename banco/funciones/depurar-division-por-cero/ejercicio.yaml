@@ -11,5 +11,5 @@ tags:
 - gimnasio
 - depuracion
 pistas:
-- Valida que `cantidad` no sea cero antes de dividir.
+- Validá que `cantidad` no sea cero antes de dividir.
 verificado: false

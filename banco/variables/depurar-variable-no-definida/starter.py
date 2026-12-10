@@ -4,4 +4,4 @@ if edad >= 18:
 else:
     mensaje = "Sos menor de edad"
 
-print(Mensaje)  # ¿Qué está mal aquí?
+print(Mensaje)  # ¿Qué está mal acá?

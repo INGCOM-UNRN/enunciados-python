@@ -12,4 +12,4 @@ for num in numeros[:]:  # [:] crea una copia
 print(f"Números impares: {impares}")
 ```
 
-**Explicación:** No modifiques una lista mientras la iterás. Usá una copia o crea una nueva lista.
+**Explicación:** No modifiques una lista mientras la iterás. Usá una copia o creá una nueva lista.

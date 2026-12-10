@@ -1,7 +1,7 @@
 ```
 INICIO AdivinaNumero
 numeroSecreto ⟸ 42
-MOSTRAR "Intenta adivinar:"
+MOSTRAR "Intentá adivinar:"
 LEER intento
 MIENTRAS intento != numeroSecreto HACER
     SI intento == numeroSecreto ENTONCES

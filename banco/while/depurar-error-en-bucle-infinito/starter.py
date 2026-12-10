@@ -1,6 +1,6 @@
 contador = 1
 while contador <= 5:
     print(f"Iteración {contador}")
-    # Falta algo aquí...
+    # Falta algo acá...
 
 print("Terminado!")

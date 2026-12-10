@@ -4,7 +4,7 @@ El programa da pistas ("mayor" o "menor") hasta que acierte.
 **Líneas desordenadas:**
 
 ```
-MOSTRAR "Intenta adivinar:"
+MOSTRAR "Intentá adivinar:"
 INICIO AdivinaNumero
     SINO SI intento < numeroSecreto ENTONCES
 FIN_MIENTRAS
