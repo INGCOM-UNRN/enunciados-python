@@ -20,8 +20,8 @@ concurrency:
 
 env:
   # deckard y deckard-python fijados a commits publicados.
-  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@ba0ac7cf072777964f5edca857dbd4212d994960
-  DECKARD_PYTHON_PKG: git+https://github.com/INGCOM-UNRN/deckard-python@a724f1b0cee2d4f3c1919a83a562e0f370e8e086
+  DECKARD: git+https://github.com/INGCOM-UNRN/deckard@036a9b7048ffa49eca5979632b2bf163ae0a8ba1
+  DECKARD_PYTHON_PKG: git+https://github.com/INGCOM-UNRN/deckard-python@c2aac05bd1b80df0c501e095911153a5d59f8fe2
   BASE_URL: /${{ github.event.repository.name }}
 
 jobs:
@@ -46,7 +46,7 @@ jobs:
 
       - name: Sitio HTML y catálogo
         run: >-
-          uvx --from "$DECKARD" deckard export html
+          uvx --from "$DECKARD" --with "$DECKARD_PYTHON_PKG" deckard export html
           --base-url "$BASE_URL" --salida _build/html
 
       - uses: actions/upload-pages-artifact@v5
