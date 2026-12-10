@@ -6,3 +6,12 @@ elif nota >= 70:
 else:
     mensaje = "Insuficiente"
 print(mensaje)
+
+# Tabla de traza (completá los valores):
+# | Línea | nota | mensaje | Salida |
+# |-------|------|---------|--------|
+# | 1     |      |         |        |
+# | 2     |      |         |        |
+# | 4     |      |         |        |
+# | 5     |      |         |        |
+# | 8     |      |         |        |

@@ -5,3 +5,12 @@ if a > b:
 else:
     mayor = b
 print("El mayor es:", mayor)
+
+# Tabla de traza (completá los valores):
+# | Línea | a   | b   | mayor | Salida |
+# |-------|-----|-----|-------|--------|
+# | 1     |     |     |       |        |
+# | 2     |     |     |       |        |
+# | 3     |     |     |       |        |
+# | 6     |     |     |       |        |
+# | 7     |     |     |       |        |
