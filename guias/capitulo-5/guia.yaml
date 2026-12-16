@@ -1,0 +1,17 @@
+nombre: 'Capítulo 5: Funciones'
+identificador: capitulo-5
+descripcion: Los ejercicios del capítulo 5 que se resuelven en hijitus, por tema y de menor a mayor dificultad.
+ejercicios:
+- id: depurar-division-por-cero
+- id: depurar-error-de-indentacion
+- id: depurar-parametros-faltantes
+- id: depurar-return-en-el-lugar-incorrecto
+- id: depurar-error-logico-en-condicion
+- id: parsons-funcion-calcular-area
+- id: parsons-funcion-factorial
+- id: parsons-funcion-par-o-impar
+- id: parsons-funcion-saludo
+- id: depurar-error-sutil-de-logica
+- id: depurar-multiples-errores
+- id: parsons-fibonacci-con-funcion
+- id: depurar-scope-de-variables

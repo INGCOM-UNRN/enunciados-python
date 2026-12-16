@@ -1,17 +1,14 @@
-nombre: 'Capítulo 4: Funciones'
+nombre: 'Capítulo 4: Listas, cadenas y sets'
 identificador: capitulo-4
 descripcion: Los ejercicios del capítulo 4 que se resuelven en hijitus, por tema y de menor a mayor dificultad.
 ejercicios:
-- id: depurar-division-por-cero
-- id: depurar-error-de-indentacion
-- id: depurar-parametros-faltantes
-- id: depurar-return-en-el-lugar-incorrecto
-- id: depurar-error-logico-en-condicion
-- id: parsons-funcion-calcular-area
-- id: parsons-funcion-factorial
-- id: parsons-funcion-par-o-impar
-- id: parsons-funcion-saludo
-- id: depurar-error-sutil-de-logica
-- id: depurar-multiples-errores
-- id: parsons-fibonacci-con-funcion
-- id: depurar-scope-de-variables
+- id: depurar-indice-fuera-de-rango
+- id: escritorio-modificar-lista
+- id: escritorio-recorrido-de-lista
+- id: depurar-lista-mutada-en-bucle
+- id: escritorio-busqueda-del-mayor
+- id: escritorio-contar-pares
+- id: escritorio-lista-invertida
+- id: escritorio-reemplazar-negativos
+- id: escritorio-sumar-posiciones-pares
+- id: depurar-error-en-diccionario

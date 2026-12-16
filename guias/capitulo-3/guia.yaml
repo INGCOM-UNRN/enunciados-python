@@ -1,14 +1,24 @@
-nombre: 'Capítulo 3: Estructuras de datos'
+nombre: 'Capítulo 3: Lazos'
 identificador: capitulo-3
 descripcion: Los ejercicios del capítulo 3 que se resuelven en hijitus, por tema y de menor a mayor dificultad.
 ejercicios:
-- id: depurar-indice-fuera-de-rango
-- id: escritorio-modificar-lista
-- id: escritorio-recorrido-de-lista
-- id: depurar-lista-mutada-en-bucle
-- id: escritorio-busqueda-del-mayor
-- id: escritorio-contar-pares
-- id: escritorio-lista-invertida
-- id: escritorio-reemplazar-negativos
-- id: escritorio-sumar-posiciones-pares
-- id: depurar-error-en-diccionario
+- id: contar-hasta-n
+- id: depurar-error-en-bucle-infinito
+- id: contar-digitos
+- id: factorial
+- id: sumar-hasta-cero
+- id: tabla-de-multiplicar
+- id: escritorio-acumulador
+- id: parsons-contar-del-1-al-5
+- id: parsons-contar-digitos
+- id: parsons-sumar-numeros-hasta-n
+- id: parsons-validar-entrada
+- id: adivinar-numero
+- id: fibonacci
+- id: numero-primo
+- id: parsons-juego-de-adivinanza
+- id: escritorio-lazo-for-con-range
+- id: parsons-contar-pares-hasta-n
+- id: parsons-encontrar-el-mayor
+- id: parsons-sumar-pares-e-impares
+- id: parsons-tabla-de-multiplicar

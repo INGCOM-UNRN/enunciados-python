@@ -19,63 +19,63 @@ temas:
   pseudocodigo:
     titulo: Pseudocódigo
     requiere: []
-    apunte: [0_primeros_pasos.md]
+    apunte: [apunte/0_primeros_pasos.md]
   prueba_escritorio:
     titulo: Pruebas de escritorio
     requiere: [pseudocodigo]
-    apunte: [0_primeros_pasos.md]
+    apunte: [apunte/0_primeros_pasos.md]
   variables:
     titulo: Variables y asignación
     requiere: []
-    apunte: [1_fundamentos.md]
+    apunte: [apunte/1_fundamentos.md]
   tipos:
     titulo: Tipos de datos
     requiere: [variables]
-    apunte: [1_fundamentos.md]
+    apunte: [apunte/1_fundamentos.md]
   entrada_salida:
     titulo: Entrada y salida
     requiere: [variables]
-    apunte: [1_fundamentos.md]
+    apunte: [apunte/1_fundamentos.md]
   operadores:
     titulo: Operadores y expresiones
     requiere: [entrada_salida]
-    apunte: [1_fundamentos.md]
+    apunte: [apunte/1_fundamentos.md]
   conversiones:
     titulo: Conversiones de tipo
     requiere: [tipos, entrada_salida]
-    apunte: [1_fundamentos.md]
+    apunte: [apunte/1_fundamentos.md]
   condicionales:
     titulo: Condicionales
     requiere: [operadores]
-    apunte: [2_control_flujo.md]
+    apunte: [apunte/2_condicionales.md]
   while:
     titulo: El lazo while
     requiere: [condicionales]
-    apunte: [2_control_flujo.md]
+    apunte: [apunte/3_lazos.md]
   for:
     titulo: El lazo for
     requiere: [while]
-    apunte: [2_control_flujo.md]
+    apunte: [apunte/3_lazos.md]
   listas:
     titulo: Listas
     requiere: [for]
-    apunte: [3_estructuras.md]
+    apunte: [apunte/4_estructuras.md]
   diccionarios:
     titulo: Diccionarios
     requiere: [listas]
-    apunte: [3_estructuras.md]
+    apunte: [extras/C_diccionarios.md]
   funciones:
     titulo: Funciones
     requiere: [condicionales, while]
-    apunte: [4_funciones.md]
+    apunte: [apunte/5_funciones.md]
   alcance:
     titulo: Alcance de las variables
     requiere: [funciones]
-    apunte: [4_funciones.md]
+    apunte: [apunte/5_funciones.md]
   ia:
     titulo: Uso responsable de la IA
     requiere: []
-    apunte: [Z_ia.md]
+    apunte: [extras/Z_ia.md]
 
 unidades:
   - id: unidad_0
@@ -85,13 +85,16 @@ unidades:
     titulo: "Capítulo 1: Fundamentos"
     temas: [variables, tipos, entrada_salida, operadores, conversiones]
   - id: unidad_2
-    titulo: "Capítulo 2: Control de flujo"
-    temas: [condicionales, while, for]
+    titulo: "Capítulo 2: Condicionales"
+    temas: [condicionales]
   - id: unidad_3
-    titulo: "Capítulo 3: Estructuras de datos"
-    temas: [listas, diccionarios]
+    titulo: "Capítulo 3: Lazos"
+    temas: [while, for]
   - id: unidad_4
-    titulo: "Capítulo 4: Funciones"
+    titulo: "Capítulo 4: Listas, cadenas y sets"
+    temas: [listas, diccionarios]
+  - id: unidad_5
+    titulo: "Capítulo 5: Funciones"
     temas: [funciones, alcance]
   - id: unidad_ia
     titulo: "Uso responsable de la IA"
